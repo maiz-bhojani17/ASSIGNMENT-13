@@ -1,0 +1,49 @@
+body{
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20230712/pngtree-sleek-black-calculator-in-3d-rendering-image_3841381.jpg);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.di{
+    color: white;
+    background-color:red;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bolder;
+    padding: 1em;
+    height: 35px;
+    padding-top: 0.5em;
+}
+
+h1{
+    text-align: center;
+    padding: 1em;
+    color: white;
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+a{
+    text-decoration: none;
+    list-style: none;
+    color: black;
+    font-size: large;
+}
+
+.btn{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.btn-1{
+    width: 110px;
+    height: 100px;
+    background-color: lime;
+    border-radius: 30px;
+}
